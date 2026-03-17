@@ -1,0 +1,13 @@
+{
+  "name": "oauth2-oidc-playground",
+  "version": "1.0.0",
+  "description": "Local OAuth 2.0 / OIDC flow playground — zero external dependencies",
+  "scripts": {
+    "start":  "node start-all.js",
+    "test":   "node start-all.js --test",
+    "as":     "node auth-server.js",
+    "rs":     "node resource-server.js",
+    "client": "node client.js"
+  },
+  "engines": { "node": ">=16.0.0" }
+}
